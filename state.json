@@ -1,6 +1,6 @@
 {
   "__meta__": {
-    "hb": "2026-12-15"
+    "hb": "2026-12-16"
   },
   "https://www.chromehearts.com/": {
     "https://www.chromehearts.com/": {
@@ -54,10 +54,6 @@
     "https://www.chromehearts.com/scents": {
       "s": false,
       "t": "Scents"
-    },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
     },
     "https://www.chromehearts.com/socks": {
       "s": false,
@@ -161,10 +157,6 @@
       "s": false,
       "t": "Scents"
     },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
-    },
     "https://www.chromehearts.com/socks": {
       "s": false,
       "t": "Socks"
@@ -251,10 +243,6 @@
       "s": false,
       "t": "Scents"
     },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
-    },
     "https://www.chromehearts.com/socks": {
       "s": false,
       "t": "Socks"
@@ -316,10 +304,6 @@
     "https://www.chromehearts.com/scents": {
       "s": false,
       "t": "Scents"
-    },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
     },
     "https://www.chromehearts.com/socks": {
       "s": false,
@@ -534,10 +518,6 @@
     "https://www.chromehearts.com/scents": {
       "s": false,
       "t": "Scents"
-    },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
     },
     "https://www.chromehearts.com/socks": {
       "s": false,
@@ -762,7 +742,7 @@
       "t": "Soap on a Rope"
     },
     "https://www.chromehearts.com/scents/33-eau-de-parfum/162006CRYXXX272.html": {
-      "s": true,
+      "s": false,
       "t": "Eau de Parfum"
     },
     "https://www.chromehearts.com/scents/33-roll-on-perfume/162008CRYXXX272.html": {
@@ -784,10 +764,6 @@
     "https://www.chromehearts.com/scents/33-soap-on-a-rope/179527XXXXXX274.html": {
       "s": false,
       "t": "Soap on a Rope"
-    },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
     },
     "https://www.chromehearts.com/socks": {
       "s": false,
@@ -990,10 +966,6 @@
     "https://www.chromehearts.com/scents": {
       "s": false,
       "t": "Scents"
-    },
-    "https://www.chromehearts.com/silichrome": {
-      "s": false,
-      "t": "Silichrome"
     },
     "https://www.chromehearts.com/socks": {
       "s": false,
